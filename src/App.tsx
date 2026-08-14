@@ -23,17 +23,19 @@ export default function App() {
         </main>
         <Footer />
         
-        {/* Developer Credit Section */}
-        <div className="bg-black/90 text-white text-center py-3 text-sm border-t border-white/10">
+        {/* Theme Matched Developer Credit */}
+        <div className="bg-cream border-t border-ink/10 py-4 text-center text-xs sm:text-sm text-ink/80 tracking-wide">
           <p>
-            Designed & Developed by <span className="font-bold text-amber-400">Tushar Nagar</span> |{" "}
+            Designed & Developed by{" "}
+            <span className="font-bold text-[#b91c1c]">Tushar Nagar</span>
+            <span className="mx-2">•</span>
             <a
               href="https://instagram.com/tushar_nagar_12"
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex items-center gap-1 text-pink-400 hover:text-pink-300 transition-colors font-medium ml-1"
+              className="font-semibold text-[#b91c1c] hover:underline transition-all"
             >
-              📸 Instagram (@tushar_nagar_12)
+              Instagram tushar_nagar_12
             </a>
           </p>
         </div>
