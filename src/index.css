@@ -1,0 +1,158 @@
+@import "tailwindcss";
+
+@theme {
+  --color-cream: #fff9f0;
+  --color-cream-dark: #f9efdd;
+  --color-brand: #c4122f;
+  --color-brand-dark: #9b0e23;
+  --color-brand-soft: #fdeeef;
+  --color-honey: #f5a623;
+  --color-honey-soft: #fdf3dd;
+  --color-ink: #2a1a10;
+  --color-cocoa: #241209;
+  --font-display: "Poppins", ui-sans-serif, system-ui, sans-serif;
+  --font-body: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-hand: "Caveat", cursive;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  @apply bg-cream text-ink font-body antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+::selection {
+  background: #c4122f;
+  color: #fff;
+}
+
+* {
+  -webkit-tap-highlight-color: transparent;
+}
+
+/* ---------- keyframes ---------- */
+@keyframes marquee {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+@keyframes float-y {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-10px);
+  }
+}
+
+@keyframes spin-slow {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes pop {
+  0% {
+    transform: scale(0.4);
+  }
+  70% {
+    transform: scale(1.25);
+  }
+  100% {
+    transform: scale(1);
+  }
+}
+
+@keyframes slide-in-right {
+  from {
+    transform: translateX(100%);
+  }
+  to {
+    transform: translateX(0);
+  }
+}
+
+@keyframes slide-down {
+  from {
+    opacity: 0;
+    transform: translateY(-8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes fade-in {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes ping-soft {
+  0% {
+    transform: scale(1);
+    opacity: 0.55;
+  }
+  80%,
+  100% {
+    transform: scale(1.55);
+    opacity: 0;
+  }
+}
+
+/* ---------- helper classes ---------- */
+.animate-marquee {
+  animation: marquee 32s linear infinite;
+}
+.animate-float {
+  animation: float-y 5s ease-in-out infinite;
+}
+.animate-spin-slower {
+  animation: spin-slow 22s linear infinite;
+}
+.animate-pop {
+  animation: pop 0.35s cubic-bezier(0.34, 1.56, 0.64, 1) both;
+}
+.animate-slide-in-right {
+  animation: slide-in-right 0.38s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+.animate-slide-down {
+  animation: slide-down 0.28s ease-out both;
+}
+.animate-fade-in {
+  animation: fade-in 0.3s ease-out both;
+}
+.animate-ping-soft {
+  animation: ping-soft 1.9s cubic-bezier(0, 0, 0.2, 1) infinite;
+}
+
+.no-scrollbar {
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+.dots-bg {
+  background-image: radial-gradient(#ecdcc2 1.4px, transparent 1.4px);
+  background-size: 24px 24px;
+}
+
+.leader {
+  border-bottom: 2px dotted #e3d2b8;
+  transform: translateY(-4px);
+  min-width: 1.5rem;
+}
